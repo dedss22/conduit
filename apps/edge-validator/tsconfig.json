@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "lib": ["ES2022", "WebWorker"],
+    "paths": {
+      "@conduit/engine": ["../../packages/engine/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*.ts"]
+}
