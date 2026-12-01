@@ -8,9 +8,9 @@
     "apps/*"
   ],
   "scripts": {
-    "test": "npm.cmd run test --workspaces --if-present",
-    "typecheck": "npm.cmd run typecheck --workspaces --if-present",
-    "build": "npm.cmd run build --workspaces --if-present"
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present"
   },
   "engines": {
     "node": ">=22.0.0"

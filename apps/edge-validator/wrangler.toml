@@ -1,0 +1,6 @@
+name = "conduit-edge-validator"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://www.andrecarvalhodev.com.br,https://andrecarvalhodev.com.br,https://conduit.andrecarvalhodev.com.br"
